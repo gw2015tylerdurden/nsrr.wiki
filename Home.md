@@ -35,3 +35,8 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
    138   1836218        2e+10  10184.1     31.2                      hf.create_dataset(f"{dataset_name}/signal", data=signal, dtype=dtype_variable_length_float)
    139   1836217    2146836.0      1.2      0.0                      total_count += 1``
 ```
+
+* 全部のh5ファイル（edfファイル）を開くことはできない
+```
+OSError: [Errno 24] Unable to open file (unable to open file: name = '~/workspace/nsrr/data/shhs2-202978.h5', errno = 24, error message = 'Too many open files', flags = 0, o_flags = 0)
+```
