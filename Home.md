@@ -84,6 +84,7 @@ tensor([[[ 0.8745,  0.8745,  0.8745,  ...,     nan,     nan,     nan],
         padding_data = pad_sequence(original_data, batch_first=True, padding_value=float('nan'))
 ```
 
+channel_labels: ['SaO2', 'THOR RES', 'ABDO RES', 'AIRFLOW']
 ```
 [WARN] sampling freq is not correct([1.0, 8.0, 8.0, 8.0]): nsrr/shhs/polysomnography/edfs/shhs2/shhs2-200079.edf:[1.0, 10.0, 10.0, 10.0]
 Processing files:   0%|| 4/2651 [00:06<1:06:47,  1.51s/it]
