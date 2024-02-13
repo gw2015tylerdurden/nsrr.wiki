@@ -92,3 +92,15 @@ Processing files:  13%|█████████████▋| 333/2651 [11:
 Processing files:  13%|█████████████▊
 ...
 ```
+
+```
+------------------------------------
+[INFO] Total created data counts: 3037838
+Wake: 1140601
+Stage 1 sleep: 107006
+Stage 2 sleep: 1096153
+Stage 3 sleep: 288180
+Stage 4 sleep: 12791
+REM sleep: 393107
+------------------------------------
+```
