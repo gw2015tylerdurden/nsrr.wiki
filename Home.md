@@ -86,11 +86,9 @@ tensor([[[ 0.8745,  0.8745,  0.8745,  ...,     nan,     nan,     nan],
 
 channel_labels: ['SaO2', 'THOR RES', 'ABDO RES', 'AIRFLOW']
 ```
-[WARN] sampling freq is not correct([1.0, 8.0, 8.0, 8.0]): nsrr/shhs/polysomnography/edfs/shhs2/shhs2-200079.edf:[1.0, 10.0, 10.0, 10.0]
-Processing files:   0%|| 4/2651 [00:06<1:06:47,  1.51s/it]
-[WARN] sampling freq is not correct([1.0, 8.0, 8.0, 8.0]): nsrr/shhs/polysomnography/edfs/shhs2/shhs2-200081.edf:[1.0, 10.0, 10.0, 10.0]
-Processing files:   0%|▎| 6/2651 [00:08<1:10:17,  1.59s/it]
-[WARN] sampling freq is not correct([1.0, 8.0, 8.0, 8.0]): nsrr/shhs/polysomnography/edfs/shhs2/shhs2-200086.edf:[1.0, 10.0, 10.0, 10.0]
-Processing files:   0%|▍
+[WARN] sampling freq is not correct([1.0, 10.0, 10.0, 10.0]):nsrr/shhs/polysomnography/edfs/shhs2/shhs2-200873.edf:[1.0, 8.0, 8.0, 8.0]
+Processing files:  13%|█████████████▋| 333/2651 [11:01<1:30:19,  2.34s/it]
+[WARN] sampling freq is not correct([1.0, 10.0, 10.0, 10.0]):nsrr/shhs/polysomnography/edfs/shhs2/shhs2-200882.edf:[1.0, 8.0, 8.0, 8.0]
+Processing files:  13%|█████████████▊
 ...
 ```
