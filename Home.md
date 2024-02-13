@@ -83,3 +83,11 @@ tensor([[[ 0.8745,  0.8745,  0.8745,  ...,     nan,     nan,     nan],
         original_data = [torch.tensor(s) for s in file[f"shhs1/signal"][:]]
         padding_data = pad_sequence(original_data, batch_first=True, padding_value=float('nan'))
 ```
+
+```
+[WARN] sampling freq is not correct([1.0, 8.0, 8.0, 8.0]): nsrr/shhs/polysomnography/edfs/shhs2/shhs2-200079.edf:[1.0, 10.0, 10.0, 10.0]
+Processing files:   0%|▏                                                                                                                                                     | 4/2651 [00:06<1:06:47,  1.51s/it][WARN] sampling freq is not correct([1.0, 8.0, 8.0, 8.0]): nsrr/shhs/polysomnography/edfs/shhs2/shhs2-200081.edf:[1.0, 10.0, 10.0, 10.0]
+Processing files:   0%|▎                                                                                                                                                     | 6/2651 [00:08<1:10:17,  1.59s/it][WARN] sampling freq is not correct([1.0, 8.0, 8.0, 8.0]): nsrr/shhs/polysomnography/edfs/shhs2/shhs2-200086.edf:[1.0, 10.0, 10.0, 10.0]
+Processing files:   0%|▍                                                                                                                                                       
+...
+```
