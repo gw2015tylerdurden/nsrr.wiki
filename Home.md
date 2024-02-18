@@ -95,6 +95,14 @@ Processing files:  13%|█████████████▊
 
 ```
 ------------------------------------
+[INFO] Total created data counts: 5679307
+Wake: 1638320
+Stage 1 sleep: 211957
+Stage 2 sleep: 2320511
+Stage 3 sleep: 672052
+Stage 4 sleep: 43999
+REM sleep: 792468
+------------------------------------
 [INFO] Total created data counts: 3037838
 Wake: 1140601
 Stage 1 sleep: 107006
@@ -103,4 +111,15 @@ Stage 3 sleep: 288180
 Stage 4 sleep: 12791
 REM sleep: 393107
 ------------------------------------
+```
+
+* self.featuresの全部の平均を取っている、最後の層だけインプットしよう
+```
+    def aggregate_multi_layers(
+            self,
+            cam_per_target_layer: np.ndarray) -> np.ndarray:
+        cam_per_target_layer = np.concatenate(cam_per_target_layer, axis=1)
+        cam_per_target_layer = np.maximum(cam_per_target_layer, 0)
+        result = np.mean(cam_per_target_layer, axis=1)
+        return scale_cam_image(result)
 ```
